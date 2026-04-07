@@ -1,0 +1,6 @@
+@import "tailwindcss"; /* Dapat saktong ganito, walang typo, walang semicolon sa dulo (pero safe naman kung meron) */
+
+@theme {
+  --color-brand-teal: #002d2d;
+  --color-brand-cream: #f8fafc;
+}
